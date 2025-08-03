@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Case Result</title>
+</head>
+<body>
+    <h2>Case Details</h2>
+    <p><strong>Parties:</strong> {{ parsed.parties }}</p>
+    <p><strong>Filing Date:</strong> {{ parsed.filing_date }}</p>
+    <p><strong>Next Hearing:</strong> {{ parsed.next_hearing }}</p>
+    <p><a href="{{ parsed.pdf_link }}" target="_blank">Download Latest Order/Judgment</a></p>
+</body>
+</html>
